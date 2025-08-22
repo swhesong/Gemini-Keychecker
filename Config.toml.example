@@ -1,0 +1,9 @@
+input_path = "keys.txt"
+backup_path = "backup_keys.txt"
+api_host = "https://generativelanguage.googleapis.com/"
+timeout_sec = 20
+max_retries = 2
+concurrency = 50
+proxy = "http://username:password@host:port"
+enable_multiplexing = true
+log_level = "info"
